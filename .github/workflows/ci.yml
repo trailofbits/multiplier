@@ -22,7 +22,8 @@ env:
 
 jobs:
   build:
-    runs-on: ubuntu-latest
+    # The LLVM 18 APT repository is available on Noble.
+    runs-on: ubuntu-24.04
 
     permissions:
       contents: write
