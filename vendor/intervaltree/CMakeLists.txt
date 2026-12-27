@@ -22,3 +22,5 @@ target_include_directories(intervaltree INTERFACE
 target_compile_definitions(intervaltree INTERFACE
   USE_INTERVAL_TREE_NAMESPACE
 )
+
+mx_install_vendor_notices(src/LICENSE)

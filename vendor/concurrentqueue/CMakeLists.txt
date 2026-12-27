@@ -18,3 +18,5 @@ add_library(concurrentqueue INTERFACE)
 
 target_include_directories(concurrentqueue INTERFACE
   "${CMAKE_CURRENT_LIST_DIR}/src")
+
+mx_install_vendor_notices(src/LICENSE.md)

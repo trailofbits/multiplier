@@ -99,6 +99,8 @@ endif(MX_ENABLE_PYTHON_BINDINGS)
 
 if(MX_ENABLE_INSTALL AND NOT MX_ENABLE_BOOTSTRAP)
   export(PACKAGE "${PROJECT_NAME}")
+
+  install(FILES LICENSE DESTINATION "${MX_INSTALL_SHARE_DIR}/licenses/multiplier")
   
   set(cmake_install_dir "${MX_INSTALL_LIB_DIR}/cmake/${PROJECT_NAME}")
   
