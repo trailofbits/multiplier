@@ -104,3 +104,5 @@ execute_process(COMMAND ${CMAKE_COMMAND} --build . --target install
 
 find_package(LLVM CONFIG REQUIRED HINTS "${MX_VENDOR_INSTALL_DIR}" NO_DEFAULT_PATH)
 find_package(Clang CONFIG REQUIRED PATHS "${MX_VENDOR_INSTALL_DIR}" NO_DEFAULT_PATH)
+
+mx_install_vendor_notices(src/LICENSE.TXT)
